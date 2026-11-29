@@ -1,0 +1,30 @@
+# Archivos temporales de Gradle
+.gradle/
+**/build/
+
+# Archivos temporales de Kotlin
+.kotlin/
+
+# Configuración local del equipo
+local.properties
+
+# Configuración local de Android Studio
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Archivos del sistema
+.DS_Store
+*.iml
+
+# Archivos de compilación nativa
+.externalNativeBuild/
+.cxx/
+
+# Capturas y archivos temporales
+captures/
+# Configuración local de Android Studio
+.idea/

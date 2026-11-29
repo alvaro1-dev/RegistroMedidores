@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meter Readings</string>
+    <string name="titulo_app">Meter Readings</string>
+    <string name="mis_lecturas">My readings</string>
+    <string name="descripcion_lecturas">Check your utility meter readings.</string>
+    <string name="agregar_lectura">Add new reading</string>
+    <string name="nueva_lectura">New reading</string>
+    <string name="registrar_medicion">Record reading</string>
+    <string name="tipo_servicio">Utility type</string>
+    <string name="lectura_medidor">Meter reading</string>
+    <string name="fecha">Date</string>
+    <string name="guardar_lectura">Save reading</string>
+    <string name="cancelar">Cancel</string>
+    <string name="agua">Water</string>
+    <string name="electricidad">Electricity</string>
+    <string name="gas">Gas</string>
+    <string name="sin_lecturas">No readings recorded yet.</string>
+    <string name="etiqueta_lectura">Reading:</string>
+    <string name="descripcion_formulario">Select a utility and enter the meter details.</string>
+    <string name="ejemplo_valor">Example: 125.5</string>
+    <string name="formato_fecha">DD/MM/YYYY</string>
+    <string name="descripcion_icono">%1$s icon</string>
+</resources>

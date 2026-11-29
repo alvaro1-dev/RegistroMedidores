@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">RegistroMedidores</string>
+    <string name="titulo_app">Registro de Medidores</string>
+    <string name="mis_lecturas">Mis lecturas</string>
+    <string name="descripcion_lecturas">Consulta las mediciones de tus servicios básicos.</string>
+    <string name="agregar_lectura">Agregar nueva lectura</string>
+    <string name="nueva_lectura">Nueva lectura</string>
+    <string name="registrar_medicion">Registrar medición</string>
+    <string name="tipo_servicio">Tipo de servicio</string>
+    <string name="lectura_medidor">Lectura del medidor</string>
+    <string name="fecha">Fecha</string>
+    <string name="guardar_lectura">Guardar lectura</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="agua">Agua</string>
+    <string name="electricidad">Electricidad</string>
+    <string name="gas">Gas</string>
+    <string name="sin_lecturas">Aún no hay lecturas registradas.</string>
+    <string name="etiqueta_lectura">Lectura:</string>
+    <string name="descripcion_formulario">Selecciona el servicio e ingresa los datos del medidor.</string>
+    <string name="ejemplo_valor">Ejemplo: 125.5</string>
+    <string name="formato_fecha">DD/MM/AAAA</string>
+    <string name="descripcion_icono">Icono de %1$s</string>
+</resources>
